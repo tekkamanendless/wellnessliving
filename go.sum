@@ -21,8 +21,8 @@ github.com/stretchr/testify v1.11.1 h1:7s2iGBzp5EwR7/aIZr8ao5+dra3wiQyKjjFuvgVKu
 github.com/stretchr/testify v1.11.1/go.mod h1:wZwfW3scLgRK+23gO65QZefKpKQRnfz6sD981Nm4B6U=
 github.com/tekkamanendless/httperror v1.0.1 h1:lKf7qlWcb6Khdxj8ZY3H2GdBX30+J1ACMNgb8jnNr8Y=
 github.com/tekkamanendless/httperror v1.0.1/go.mod h1:tYTDnOTP2Av5x3e2CUf9t671QPMIJvgS/8ErXGQ4pK0=
-github.com/tekkamanendless/restapiclient v0.2.0 h1:taUmxg+7igxwAh1wZJMaMdU+uIbiaA5Dkb2jaZmEhUs=
-github.com/tekkamanendless/restapiclient v0.2.0/go.mod h1:YNZo/IcvOIjJlk5dUkUxyZ2wMNbjdwemFaN5tVBCfV0=
+github.com/tekkamanendless/restapiclient v0.2.3 h1:qWZmmKSIXKc2ic0IVpO2hyAvwRrWgwFtMtsEvPry9oQ=
+github.com/tekkamanendless/restapiclient v0.2.3/go.mod h1:YNZo/IcvOIjJlk5dUkUxyZ2wMNbjdwemFaN5tVBCfV0=
 golang.org/x/crypto v0.20.0 h1:jmAMJJZXr5KiCw05dfYK9QnqaqKLYXijU23lsEdcQqg=
 golang.org/x/crypto v0.20.0/go.mod h1:Xwo95rrVNIoSMx9wa1JroENMToLWn3RNVrTBpLHgZPQ=
 golang.org/x/sys v0.0.0-20220715151400-c0bba94af5f8/go.mod h1:oPkhp1MJrh7nUepCBck5+mAzfO9JrbApNNgaTdGDITg=
